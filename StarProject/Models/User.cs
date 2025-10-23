@@ -9,7 +9,7 @@ public partial class User
 
     public string Account { get; set; } = null!;
 
-    public string PasswordHash { get; set; } = null!;
+    public string? PasswordHash { get; set; }
 
     public string? PasswordSalt { get; set; }
 
@@ -24,6 +24,12 @@ public partial class User
     public string IdNumber { get; set; } = null!;
 
     public byte Status { get; set; }
+
+    public string? Provider { get; set; }
+
+    public string? ProviderKey { get; set; }
+
+    public string? Token { get; set; }
 
     public virtual ICollection<Cart> Carts { get; set; } = new List<Cart>();
 
